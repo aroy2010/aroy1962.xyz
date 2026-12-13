@@ -25,10 +25,8 @@ export const SITE = {
 export const NAVIGATION = [
   { to: "/", label: "Inicio" },
   { to: "/categories/la-cueva", label: "La Cueva" },
-  { to: "/categories/las-sombras", label: "Las Sombras" },
-  { to: "/categories/el-exterior", label: "El Exterior" },
-  { to: "/categories/el-sol", label: "El Sol" },
-  { to: "/categories/el-regreso", label: "El Regreso" },
+  { to: "/categories/la-claridad", label: "La Claridad" },
+  { to: "/categories/compartiendo", label: "Compartiendo" },
   { to: "/about", label: "Acerca de" },
 ];
 
@@ -92,6 +90,8 @@ export const authors = [
 
 export const categories = [
   { slug: "la-cueva", name: "La Cueva" },
+  { slug: "la-claridad", name: "La Claridad" },
+  { slug: "compartiendo", name: "Compartiendo" },
   { slug: "las-sombras", name: "Las Sombras" },
   { slug: "la-salida", name: "La Salida" },
   { slug: "el-exterior", name: "El Exterior" },
